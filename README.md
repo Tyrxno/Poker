@@ -1,5 +1,10 @@
-# Poker Coach
+# Poker & Chess
 
-Single-player heads-up Texas Hold'em that explains the expected value (EV) of your decisions. Everything is in `index.html`: no build step, no accounts, no external requests. Your stats are saved only in your browser.
+- **Poker**: heads-up Texas Hold'em against a bot, with a coach that explains expected value (EV).
+- **Learn EV**: small exercises on outs, pot odds and EV.
+- **Chess**: against a simple bot.
+- **Multiplayer**: "Invite a friend" creates a link. One friend can open it and play both games. No account.
 
-The coach estimates your win chance by simulating hands the bot could hold, given how it has bet. EVs are estimates that ignore betting on later streets.
+Everything is in `index.html`, with no build step. Multiplayer connects the two browsers directly with PeerJS (its free public server introduces them). The inviting player's browser deals the poker cards, so play only with people you trust. Some company networks block these connections.
+
+Includes chess.js (BSD) and PeerJS (MIT).
