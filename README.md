@@ -1,6 +1,6 @@
 # Poker & Chess
 
-- **Poker**: heads-up Texas Hold'em against four player types and a mystery player you learn to read. Guess your winning chance, then compare it with the price.
+- **Poker**: heads-up Texas Hold'em against four player types and a mystery player you learn to read. Matches with rising blinds, all-in odds bar, and two stars per opponent. Guess your winning chance, then compare it with the price.
 - **Learn EV**: small exercises on outs, pot odds and EV.
 - **Chess**: against a simple bot.
 - **Multiplayer**: "Invite a friend" creates a link. One friend can open it and play both games. No account.
