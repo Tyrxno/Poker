@@ -117,11 +117,14 @@ body.pk #side>section,body.pk #side>details{display:none;flex:1;min-height:0;ove
 #side .duel{margin:5px 0;gap:6px}#side .duel div{padding:5px 2px;border-radius:10px}#side .duel b{font-size:20px}#side .duel small{font-size:11.5px;line-height:1.2;display:block}.v{padding:0}.v h3{font-size:16px}.v p{margin:3px 0 4px;font-size:14.5px}#tb .est button{min-height:38px;font-size:13.5px}#reads p{margin:6px 0;font-size:14px}#reads .meter{margin-top:2px;font-size:14px}#reads .bar{height:10px;margin:4px 0}#reads .row{margin-top:6px;gap:6px}#reads .row button{min-height:36px;padding:3px;font-size:13.5px}
 #practice .q:not(.now){display:none}#practice .felt{padding:8px}#practice .felt>.cards{margin-top:8px!important}#practice .felt>.cards+div{margin:5px 0!important;font-size:14px}.ask{margin:8px 0 0;font-size:16px}.q{margin-top:8px;padding:12px 14px}.q p{font-size:15px;margin:4px 0}.outs{--cw:30px;margin:3px 0 6px}#practice .row{margin-top:8px}body:not(.pk) main{padding-bottom:calc(16px + env(safe-area-inset-bottom))}
 body.pk main{align-items:stretch}#table .made{display:none}#table .seat{flex-wrap:nowrap}#table .seat .bet{width:auto;order:3;margin:0;min-width:44px;font-size:15px}#c1{--cw:36px}#table .plate .av,#table .plate .av .face{width:38px;height:38px}#table .felt{gap:5px 10px;padding:8px 6px}#pot{margin:0}
-#practice{display:flex;flex-direction:column;--cw:44px}#practice .plate .av,#practice .plate .av .face{width:36px;height:36px}#practice .q:not(.good):not(.bad){order:1}#practice .q.good,#practice .q.bad{order:2}#practice .row:not(.q .row){order:3}#practice>p:last-child{order:4;margin:8px 0}#tb:has(.done)~*,#turn:has(.done) .last,#turn:has(#gn) .last,#tb .ask1{display:none}#stabs button{white-space:nowrap;padding:3px}#tb .st:has(.duel){display:flex;flex-direction:column}#tb .st .duel{order:1}#tb .five:has(:disabled){display:none}#tb .wl{margin:4px 0;gap:6px}#tb .wl span{padding:4px;font-size:12px}#tb .wl b{font-size:18px}#tb .parts{height:28px;margin:4px 0}#tb p{margin:3px 0}#gn{min-height:36px;padding:4px;margin-top:4px}#tb .done{flex-wrap:nowrap;white-space:nowrap;overflow:hidden;font-size:12px;gap:4px}#tb .done span{padding:3px 7px}#practice>.row:has(.main){position:sticky;bottom:calc(8px + env(safe-area-inset-bottom));z-index:2}#practice .ask{font-size:15px;margin-top:6px}
+#practice{display:flex;flex-direction:column;--cw:44px}#practice .plate .av,#practice .plate .av .face{width:36px;height:36px}#practice .q:not(.good):not(.bad){order:1}#practice .q.good,#practice .q.bad{order:2}#practice .row:not(.q .row){order:3}#practice>p:last-child{order:4;margin:8px 0}#tb:has(.done)~*,#turn:has(.done) .last,#turn:has(#gn) .last,#tb .ask1{display:none}#stabs button{white-space:nowrap;padding:3px}#tb .st:has(.duel){display:flex;flex-direction:column}#tb .st .duel{order:1}#tb .st .why{order:2;margin-top:2px}#tb .five:has(:disabled){display:none}#tb .wl{margin:4px 0;gap:6px}#tb .wl span{padding:4px;font-size:12px}#tb .wl b{font-size:18px}#tb .parts{height:28px;margin:4px 0}#tb p{margin:3px 0}#gn{min-height:36px;padding:4px;margin-top:4px}#tb .done{flex-wrap:nowrap;white-space:nowrap;overflow:hidden;font-size:12px;gap:4px}#tb .done span{padding:3px 7px}#practice>.row:has(.main){position:sticky;bottom:calc(8px + env(safe-area-inset-bottom));z-index:2}#practice .ask{font-size:15px;margin-top:6px}
 }
-@media(max-width:600px) and (max-height:700px){#turn .last{display:none}body.pk #side>section{padding:7px 12px}#turn .wl span{padding:2px}}
+@media(max-width:600px) and (max-height:700px){#turn .last,#turn .duel .sm{display:none}body.pk #side>section{padding:7px 12px}#turn .wl span{padding:2px}}
 @media(max-width:600px) and (max-height:610px){body{--cw:40px}.plate .av,.plate .av .face{width:34px;height:34px}.bet{min-height:16px;margin:1px 0}#table .made{display:none}}
 /* coach on the table */
+#tell{min-height:0;padding:3px 10px;margin-left:2px;font-size:.95em;font-weight:700;background:#1d2528;color:#fbf5e6;border-radius:12px;box-shadow:none}.q1 #tell{background:var(--accent);color:#14181f}#tb .why{color:var(--dim);font-size:13.5px}#practice details{border:0;background:none;padding:4px 0}
+@media(min-width:601px) and (max-width:960px){h1{width:auto!important;font-size:20px}header{flex-wrap:nowrap;gap:12px}.tabs{width:auto;flex:none}.tabs button{padding:6px 11px}header>span{flex:none}}
+@media(min-width:601px) and (max-width:1120px){#opps button{display:flex!important;flex-direction:column;text-align:center!important;gap:2px!important;padding:6px 2px!important}#opps small{align-self:center!important}}
 #say{display:flex;gap:10px;align-items:flex-start;max-width:470px;margin:8px auto 2px;background:#fbf5e6;color:#1d2528;border-radius:16px;padding:9px 14px 9px 10px;text-align:left;font-size:15px;line-height:1.35;box-shadow:0 5px 14px #0006}#say[hidden]{display:none}#say .ic{flex:none;width:28px;height:28px;border-radius:50%;background:#f47b5c;color:#fff;display:grid;place-items:center;font:800 15px/1 system-ui}#say .m{display:none}#say b.go{color:#a8361b}
 .rec{outline:3px solid var(--accent)!important;outline-offset:3px;animation:pulse 1.5s infinite}@keyframes pulse{50%{outline-offset:6px}}
 .q1 #say{background:var(--btn);color:var(--ink);border:1px solid var(--line)}.q1 #say .ic{background:var(--accent);color:#14181f}.q1 #say b.go{color:var(--accent)}
@@ -267,14 +270,14 @@ function draws(g){const b=g.board;if(b.length<3||b.length>4)return null;const cs
 function analyse(g,sizes,N=8000){ // EV of each option, from your seat
  const me=g.hole[0],known=[...me,...g.board],toCall=g.bets[1]-g.bets[0];
  const cum=[],ids=[];let t=0;COMBOS.forEach(([a,b],i)=>{if(!known.includes(a)&&!known.includes(b)&&g.w[i]>0){t+=g.w[i];cum.push(t);ids.push(i)}});
- const raise=sizes.map(to=>({to,cost:to-g.bets[0],ev:0,fold:0}));let eq=0;
+ const raise=sizes.map(to=>({to,cost:to-g.bets[0],ev:0,fold:0,cw:0}));let eq=0;
  for(let n=0;n<N;n++){const x=Math.random()*t;let lo=0,hi=cum.length-1;while(lo<hi){const m=lo+hi>>1;cum[m]>x?hi=m:lo=m+1}
   const i=ids[lo],opp=COMBOS[i],b=g.board.slice();
   while(b.length<5){const c=Math.random()*52|0;if(!known.includes(c)&&!opp.includes(c)&&!b.includes(c))b.push(c)}
   const A=score([...me,...b]),B=score([...opp,...b]),w=A>B?1:A===B?.5:0;eq+=w;
   for(const r of raise){const cost=r.to-g.bets[0],bc=r.to-g.bets[1],pf=policy(g.str[i],bc,g.pot+cost,g.raises+1,false,g.model).fold;
-   r.fold+=pf/N;r.ev+=(pf*g.pot+(1-pf)*(w*(g.pot+cost+bc)-cost))/N}}
- eq/=N;return{who:g.model===g.style?g.who:'An average player',outs:draws(g),cards:g.board.length,made:g.board.length?cat(score([...g.hole[0],...g.board])):-1,eq,toCall,pot:g.pot,need:toCall/(g.pot+toCall),call:eq*(g.pot+toCall)-toCall,raise}}
+   r.fold+=pf/N;r.cw+=(1-pf)*w/N;r.ev+=(pf*g.pot+(1-pf)*(w*(g.pot+cost+bc)-cost))/N}}
+ eq/=N;for(const r of raise)r.cw/=Math.max(1e-9,1-r.fold);return{who:g.model===g.style?g.who:'An average player',outs:draws(g),cards:g.board.length,made:g.board.length?cat(score([...g.hole[0],...g.board])):-1,eq,toCall,pot:g.pot,need:toCall/(g.pot+toCall),call:eq*(g.pot+toCall)-toCall,raise}}
 function limits(g,p){const o=1-p,max=Math.min(g.bets[p]+g.stack[p],g.bets[o]+g.stack[o]);return{max,min:Math.min(max,g.bets[o]+g.last),can:max>g.bets[o]}}
 function sizeTo(g,p,f){const o=1-p,L=limits(g,p),tc=g.bets[o]-g.bets[p];return Math.max(L.min,Math.min(L.max,Math.round((g.bets[o]+f*(g.pot+tc))/5)*5))}
 function newHand(dealer,style=STY.ada,model=style,who=style.name,stacks=[START,START]){const d=[...Array(52).keys()];for(let i=51;i;i--){const j=Math.random()*(i+1)|0;[d[i],d[j]]=[d[j],d[i]]}
@@ -292,15 +295,23 @@ function act(g,type,to){const p=g.turn,o=1-p;
  if(!g.stack[0]||!g.stack[1])while(g.board.length<5)deal();
  if(g.board.length===5){const A=score([...g.hole[0],...g.board]),B=score([...g.hole[1],...g.board]);g.show=[A,B];return finish(g,A>B?1:A===B?.5:0)}
  deal();g.bets=[0,0];g.acted=0;g.raises=0;g.last=BB;g.turn=1-g.dealer;g.str=strengths(g.board)}
+const SZ=[.33,.67,1],sizeP=(k,s)=>k===STY.nina?(s>.85?[.1,.3,.6]:[.7,.25,.05]):k===STY.beat?(s>.9?[.5,.35,.15]:[.7,.25,.05]):k===STY.rocco?(s>.8?[.1,.4,.5]:[.15,.4,.45]):s>.8?[.2,.4,.4]:s<.25?[.3,.4,.3]:[.5,.4,.1];
+function botTo(g,f){const L=limits(g,1),t=sizeTo(g,1,g.board.length?f:.67);return t-g.bets[1]>.7*(L.max-g.bets[1])?L.max:t}
 function botMove(g){const tc=g.bets[0]-g.bets[1],L=limits(g,1),P=(s,y=g.model)=>policy(s,tc,g.pot,g.raises,L.can,y),me=P(g.str[idx(...g.hole[1])],g.style),x=Math.random();
- const type=x<me.fold?'fold':x<me.fold+me.raise?'raise':'call',to=type==='raise'?sizeTo(g,1,.65):0;
+ const type=x<me.fold?'fold':x<me.fold+me.raise?'raise':'call',tos=type==='raise'?SZ.map(f=>botTo(g,f)):[];let to=0;if(type==='raise'){const q=sizeP(g.style,g.str[idx(...g.hole[1])]),y=Math.random();to=tos[y<q[0]?0:y<q[0]+q[1]?1:2];if(g.board.length)g.bb=(g.bb||0)+1}
+ const pt=s=>sizeP(g.model,s).reduce((m,q,i)=>m+(tos[i]===to?q:0),0);
  // the coach learns from what the bot did, never from its real cards
- for(let i=0;i<1326;i++){const q=P(g.str[i]);g.w[i]*=type==='fold'?q.fold:type==='raise'?q.raise:1-q.fold-q.raise}
+ for(let i=0;i<1326;i++){const q=P(g.str[i]);g.w[i]*=type==='fold'?q.fold:type==='raise'?q.raise*pt(g.str[i]):1-q.fold-q.raise}
  if(!g.w.some(x=>x>1e-12))g.w.fill(1);
- g.did={type,tc};const w=g.who,text=type==='fold'?`${w} folds.`:type==='call'?(tc?`${w} calls ${tc}.`:`${w} checks.`):tc?`${w} raises to ${to}.`:`${w} bets ${to}.`;
+ g.did={type,tc,blind:!g.board.length&&g.raises===1};const w=g.who,text=type==='fold'?`${w} folds.`:type==='call'?(tc?`${w} calls ${tc}.`:`${w} checks.`):tc?`${w} raises to ${to}.`:`${w} bets ${to}.`;
  act(g,type,to);return text}
 const ch=x=>(Math.round(x)>0?'+':Math.round(x)<0?'−':'')+Math.abs(Math.round(x));
-const about=e=>{const l=Math.max(0,Math.min(90,Math.round((e*100-5)/5)*5));return`${l}–${l+10}%`};
+const about=e=>pc(e);
+function recommend(a,bluff){const thr=Math.max(5,.1*a.pot),base=Math.max(0,a.call),b=a.raise.reduce((m,r)=>!m||r.ev>m.ev?r:m,null),close=!!a.toCall&&Math.abs(a.eq-a.need)<.03;
+ const good=b&&b.ev>base+thr,be=b?b.cost/(a.pot+b.cost):0;
+ if(good&&a.eq>.5)return{act:'raise',to:b.to,best:b,gain:b.ev-base,close,be};
+ if(good&&bluff&&a.cards&&b.fold>be+.03)return{act:'raise',bluff:true,to:b.to,best:b,gain:b.ev-base,close,be};
+ return{act:close?'close':a.toCall&&a.call<0?'fold':'call',to:0,best:b,close,be}}
 const often=f=>f<.08?'almost never':f>.85?'almost always':f>.62?'about 2 times in 3':f>.42?'about half the time':`about 1 time in ${Math.round(1/f)}`;
 // what you can really work out at a live table
 function live(a,type){const dr=a.outs,left=5-a.cards;
@@ -309,29 +320,37 @@ function live(a,type){const dr=a.outs,left=5-a.cards;
   if(dr)return need+`Then count: you have ${dr.t}, about ${dr.n} outs. Outs × 2 = ${dr.n*2}% for the next card${left>1?`, or × 4 = ${dr.n*4}% if you see both cards`:''}.`;
   return need+(a.cards?'Then ask which worse hands would bet like this. If you can name several, call. If only better hands bet, fold.':'Then ask how strong your cards are. Pairs, aces and two high cards usually justify a small call.')}
  return a.eq>.6?'You are often ahead here. Ask which worse hands would pay a bet.':'Nobody has bet, so the next card is free.'}
-function judge(a,type){const W=a.who;const tol=Math.max(5,Math.min(20,.07*a.pot)),mine=a.raise[0],alts=a.raise.slice(1),best=alts.reduce((m,r)=>!m||r.ev>m.ev?r:m,null);
- const odds=`You had to pay ${a.toCall} for a final pot of ${a.pot+a.toCall}, so you needed ${pc(a.need)}. You win roughly ${about(a.eq)}.`;
- const R=(k,title,text,loss=0)=>({k,title,text,loss});
+function judge(a,type,rec=recommend(a,true)){const W=a.who,tol=Math.max(5,Math.min(20,.07*a.pot)),near=`Very close: you need ${pc(a.need)} and win about ${about(a.eq)}. Calling and folding are both fine.`;
+ const odds=`You pay ${a.toCall} for a pot of ${a.pot+a.toCall} after your call, so you need ${pc(a.need)}. You win about ${about(a.eq)}.`;
+ const R=(k,title,text,loss=0)=>({k,title,text,loss}),more=rec.act==='raise'?`${rec.bluff?'A bluff':a.toCall?'Raising':'Betting'} to ${rec.to} earns about ${Math.max(1,Math.round(rec.gain))} chips more on average.`:'';
  if(type==='fold'){if(!a.toCall)return R('bad','Never fold for free','Checking costs nothing and you could still win.',a.call);
-  return a.call>tol?R('bad','You folded too early',odds+` Calling was worth ${ch(a.call)} chips on average.`,a.call):R('good','Good fold',odds+(a.call>0?' It was close, so folding costs almost nothing.':' Calling would lose chips over time.'))}
- if(type==='call'){if(a.toCall&&a.call<-tol)return R('bad','Bad call: negative EV',odds+` This call loses about ${Math.round(-a.call)} chips each time you make it.`,-a.call);
-  if(best&&a.eq>.5&&best.ev-a.call>Math.max(15,.35*a.pot))return R('ok',a.toCall?'Fine, but a raise earns more':'Fine, but a bet earns more',`You win roughly ${about(a.eq)}. ${a.toCall?'Raising':'Betting'} to around ${best.to} makes weaker hands pay or fold.`);
-  if(a.toCall&&a.call<0)return R('ok','Close call',odds+' Folding was slightly better, but the difference is tiny.');
-  return R('good',a.toCall?'Good call':'Good check',a.toCall?odds:`You win roughly ${about(a.eq)}. Checking keeps the pot small at no cost.`)}
- const base=Math.max(0,a.call),loss=base-mine.ev;
- if(loss>tol)return R('bad','This bet loses value',`${W} folds here ${often(mine.fold)}. When you get called, you are usually behind. ${a.call>=0?(a.toCall?'Calling':'Checking'):'Folding'} was better.`,loss);
- if(best&&best.ev-mine.ev>Math.max(15,.35*a.pot))return R('ok','Right idea, wrong size',`Betting is good here, but a size of around ${best.to} earns more.`);
- return R('good',a.eq>.5?'Good value bet':'Good bluff spot',`${W} folds here ${often(mine.fold)}, and you win roughly ${about(a.eq)} overall.`)}
+  if(rec.close)return R('good','Close, folding is fine',near);
+  if(a.call>tol)return R('bad','You folded too early',odds+` Calling was worth ${ch(a.call)} chips on average.`,a.call);
+  return rec.act==='raise'?R('ok',rec.bluff?'Fine, but a bluff was possible':'Fine, but a raise earns more',odds+' '+more):R('good','Good fold',odds+(a.call>0?' The difference is small.':' Calling would lose chips over time.'))}
+ if(type==='call'){if(rec.act==='raise')return R('ok',rec.bluff?'Fine, but a bluff earns more':a.toCall?'Fine, but a raise earns more':'Fine, but a bet earns more',more);
+  if(rec.close)return R('good','Close, calling is fine',near);
+  if(a.toCall&&a.call<-tol)return R('bad','Bad call',odds+` This call loses about ${Math.round(-a.call)} chips each time you make it.`,-a.call);
+  if(a.toCall&&a.call<0)return R('ok','Folding was a bit better',odds);
+  return R('good',a.toCall?'Good call':'Good check',a.toCall?odds:`You win about ${about(a.eq)}. Checking is free.`)}
+ const mine=a.raise[0],b=a.raise.slice(1).reduce((m,r)=>!m||r.ev>m.ev?r:m,null),base=Math.max(0,a.call),loss=base-mine.ev;
+ if(loss>tol)return R('bad','This bet loses value',`${W} folds here ${often(mine.fold)}. When you get called, you win only ${pc(mine.cw)}. ${a.call>=0?(a.toCall?'Calling':'Checking'):'Folding'} was better.`,loss);
+ if(mine.to!==rec.to&&b&&b.ev-mine.ev>Math.max(15,.25*a.pot))return R('ok','Right idea, wrong size',`Betting is good here, but a size of around ${b.to} earns more.`);
+ if(rec.act!=='raise')return R('ok',`Fine, about as good as ${rec.act==='fold'?'folding':a.toCall?'calling':'checking'}`,`${W} folds here ${often(mine.fold)}. When you get called, you win ${pc(mine.cw)}.`);
+ return R('good',a.eq>.5?'Good bet':'Good bluff',`${W} folds here ${often(mine.fold)}. When you get called, you win ${pc(mine.cw)}.`)}
 // What you really hold, without what everybody shares on the board
 function holding(g){const[a,b]=g.hole[0].map(rk),hi=Math.max(a,b),lo=Math.min(a,b),bd=g.board,N=r=>({14:'ace',13:'king',12:'queen',11:'jack'})[r]||String(r);
  if(!bd.length){if(a===b)return hi>8?{k:'strong',t:`a high pair (${N(hi)}s)`}:{k:'mid',t:`a small pair (${N(hi)}s)`};
   if(hi===14&&lo>10)return{k:'strong',t:`ace and ${N(lo)}`};if(hi===14)return{k:'mid',t:'an ace with a smaller card'};if(lo>9)return{k:'mid',t:'two high cards'};return{k:'low',t:'low or unconnected cards'}}
  const br=bd.map(rk),top=Math.max(...br),cf=cat(score([...g.hole[0],...bd])),cb=cat(score(bd)),dup=br.find((r,i)=>br.indexOf(r)!==i),note=dup&&!br.every(r=>r===dup)?` The pair of ${N(dup)}s on the table belongs to both of you, so it does not count as yours.`:'';
  const m=[...new Set([a,b])].filter(r=>br.includes(r));
- if(cf>cb&&cf>2)return{k:'strong',t:CAT[cf].toLowerCase()};if(a!==b&&m.length===2)return{k:'strong',t:`two pair, ${N(hi)}s and ${N(lo)}s`};
+ const cs=[...g.hole[0],...bd],fs=[0,1,2,3].find(u=>cs.filter(c=>su(c)===u).length>4);
+ if(cf===5&&bd.filter(c=>su(c)===fs).length===4){const q=Math.max(0,...g.hole[0].filter(c=>su(c)===fs).map(rk));if(q<10)return{k:'strong',n:'Flush, but a low one',t:'a low flush, and one higher card of that suit beats you'}}
+ if(cf>cb&&cf>2)return{k:'strong',t:CAT[cf].toLowerCase()};
+ if(cb>3)return{k:'none',n:'The table makes this hand',t:`the same ${CAT[cb].toLowerCase()} that your opponent can use`};
+ if(cb===3&&cf===3){const q=br.find(x=>br.filter(y=>y===x).length===3);return{k:'none',n:`Three ${N(q)}s are shared`,t:`no pair of your own, so your ${N(hi)} is the tie-breaker`}}if(a!==b&&m.length===2)return{k:'strong',t:`two pair, ${N(hi)}s and ${N(lo)}s`};
  if(a===b&&cf<3)return{k:hi>top?'top':'weak',t:`a pair of ${N(hi)}s, ${hi>top?'higher than':'not higher than'} the cards on the table`,note};
  if(m.length===1&&cf<4)return m[0]===top?{k:'top',t:`a pair of ${N(top)}s, the highest card on the table`,note}:{k:'weak',t:`a pair of ${N(m[0])}s, but there is a higher card on the table`,note};
- const d=draws(g);if(d)return{k:'draw',t:`${d.t} (${d.n} outs), nothing made yet`};return{k:'none',t:'nothing of your own yet',note}}
+ const d=draws(g);if(d)return{k:'draw',n:d.n<8?'Weak draw':'Good draw, nothing made yet',t:`${d.t}: ${d.n} cards help you, about ${Math.round(d.n*2.2)}% per card`};return{k:'none',t:'nothing of your own yet',note}}
 const heat=g=>{const n=g.board.length?g.raises:g.raises-1;return n<1?0:n<2?1:2}; // 0 quiet, 1 bet, 2 raise
 // Practice: one card to come, you are behind, bot's cards are open, so the maths is exact
 function puzzle(){for(;;){const d=[...Array(52).keys()];for(let i=0;i<8;i++){const j=i+(Math.random()*(52-i)|0);[d[i],d[j]]=[d[j],d[i]]}
@@ -339,8 +358,8 @@ function puzzle(){for(;;){const d=[...Array(52).keys()];for(let i=0;i<8;i++){con
  const a=score([...me,...board]),b=score([...bot,...board]);if(a>=b||cat(b)<1)continue;
  for(const c of rest){const x=score([...me,...board,c]),y=score([...bot,...board,c]);if(x===y)tie=true;if(x>y)win.push({c,k:cat(x)})}
  const n=win.length;if(tie||n<3||n>15||(n<8&&Math.random()<.7))continue;
- const good=Math.random()<.5,w=n/44*100,ok=[10,20,30,40,50,60].filter(q=>good?q/2<w-4:q/2>w+4);if(!ok.length)continue;
- const bet=ok[Math.random()*ok.length|0];return{me,bot,board,win,n,bet,pot:200-2*bet,need:bet/2,w,call:good,total:n*(200-bet)-(44-n)*bet,now:[cat(a),cat(b)]}}}
+ const good=Math.random()<.5,w=n/44*100,F=[120,200,300,400][Math.random()*4|0],ok=[5,10,15,20,25,30].filter(q=>(good?q<w-4:q>w+4)&&q*F%500===0&&q*F>=1000);if(!ok.length)continue;
+ const need=ok[Math.random()*ok.length|0],bet=need*F/100;return{me,bot,board,win,n,bet,final:F,pot:F-2*bet,need,w,call:good,total:n*(F-bet)-(44-n)*bet,now:[cat(a),cat(b)]}}}
 //UI
 const $=i=>document.getElementById(i);let g,S={net:0,n:0,good:0,lost:0},dealer=1,busy=false,msg='',log=[];
 try{S={...S,...JSON.parse(localStorage.getItem('poker-coach'))}}catch{}
@@ -360,20 +379,28 @@ const duel=(a,ch)=>`<div class="duel"><div class="price"><small>${a.toCall?'You 
 let est=null;const BK=[[0,.25,'< 25%'],[.25,.5,'25–50%'],[.5,.75,'50–75%'],[.75,1,'> 75%']];
 // the coach's advice for this exact moment
 let AD={};
-function advice(){if(AD.g===g&&AD.p===g.pot&&AD.b===g.board.length)return AD;const can=limits(g,0).can,a=analyse(g,can?[.5,.75,1].map(f=>sizeTo(g,0,f)):[]),b=a.raise.reduce((m,r)=>!m||r.ev>m.ev?r:m,null);
- let act=a.toCall&&a.call<0?'fold':'call',to=0;if(b&&a.eq>.5&&b.ev>Math.max(0,a.call)+Math.max(5,.1*a.pot)){act='raise';to=b.to}
- return AD={g,p:g.pot,b:g.board.length,a,act,to}}
-function comment(mine){const o=holding(g),W=g.who,post=g.board.length,full=set.say==='full'&&set.coach!=='test',lv=log.length&&log[log.length-1].match(/class="v (\w+)".*?<h3>(.*?)<\/h3>/);
- if(!mine){if(!lv)return'';const tip={good:g.over&&g.net<0?' The result was bad, but the decision was right.':'',ok:' Not a mistake, but there was a better option.',bad:' Open “why?” in the coach box to see what went wrong.'}[lv[1]];return`<b>${lv[2]}.</b>${tip}`}
- const t=heat(g),tc=g.bets[1]-g.bets[0],name={strong:post?'Strong hand':'Strong start',top:'Good hand, but not unbeatable',mid:'Decent start',weak:'Only a small pair',draw:'Nothing yet, but a good draw',none:post?'You have nothing yet':'',low:'Weak start'}[o.k];
- const they=t>1?`${W} raised, that usually means strength.`:t?`${W} bet ${g.bets[1]-g.bets[0]}, so they like their cards.`:post?(tc?'':`${W} shows no strength so far.`):'';
- const hint=`<b>${name}:</b> ${o.t}. ${they}`;if(!full)return hint;
- const v=advice(),a=v.a,bt=a.toCall||g.bets[1]?'Raise to':'Bet';
- return`<b>${name}:</b> ${phone()?'':o.t+'. '}${they} `+(v.act==='raise'?`<b class="go">${bt} ${v.to}</b>, worse hands will pay you.`:v.act==='fold'?`<b class="go">Fold.</b> You need ${pc(a.need)} and win only ${about(a.eq)}.`:a.toCall?`<b class="go">Call.</b> You need ${pc(a.need)} and win ${about(a.eq)}.`:`<b class="go">Check.</b> ${a.eq>.5?'Keep the pot small.':'It is free, so see the next card.'}`)}
+function advice(){if(AD.g===g&&AD.p===g.pot&&AD.b===g.board.length)return AD;const a=analyse(g,limits(g,0).can?[.33,.67,1].map(f=>sizeTo(g,0,f)):[]),q=R[g.fk]||{b:0,f:0};
+ return AD={g,p:g.pot,b:g.board.length,a,...recommend(a,g.model===g.style||q.b>=8&&q.f/q.b>.45)}}
+const told=()=>set.coach!=='guide'||est&&(est.tell||est.h!==undefined),full=()=>set.say==='full'&&set.coach!=='test';
+const sizeWord=()=>{const t=g.bets[1]-g.bets[0],x=t/(g.pot-t);return x<.45?'small':x<.85?'medium':'big'};
+let last=null;
+function story(){const W=g.who;if(!g.show&&!(g.folded===0&&set.reveal))return'';if(g.board.length<3)return'';const q=g.str[idx(...g.hole[1])],n=g.bb||0,x=n===1?'once':n+' times';
+ return n&&q<.4?` ${W} bet ${x} with a weak hand: a bluff.`:n&&q>.75?` ${W} bet ${x} and really had it.`:!n&&q>.85?` ${W} had a strong hand but never bet: a trap.`:''}
+function comment(mine){const o=holding(g),W=g.who,post=g.board.length,lv=log.length&&log[log.length-1].match(/class="v (\w+)".*?<h3>(.*?)<\/h3>/);
+ if(!mine){if(!lv)return g.over?story():'';
+  const tip=lv[1]==='bad'?' Tap “why?” in the coach box.':lv[1]==='ok'?'':g.over&&g.folded===0&&last?` You saved ${last.toCall} chips.`:g.over&&g.show&&g.net<0?' You lost, but the decision was right.':'';return`<b>${lv[2]}.</b>${tip}${g.over?story():''}`}
+ const t=heat(g),tc=g.bets[1]-g.bets[0],name={strong:post?'Strong hand':'Strong start',top:'Good hand, not unbeatable',mid:'Decent start',weak:'A pair, but a higher card is out there',draw:'A draw',none:post?'You have nothing yet':'',low:'Weak start'}[o.k],nm=o.n||name;
+ const they=t>1?`${W} raised, that usually means strength.`:t?`${W} made a ${sizeWord()} bet.`:post?(tc?'':`${W} shows no strength so far.`):'';
+ const hint=`<b>${nm}:</b> ${o.t}. ${they}`;if(!full())return hint;
+ if(!told())return tc?`<b>${t?`${W} ${t>1?'raised. You must add':'bet'} ${tc}`:`It costs ${tc} to play`}.</b> Is calling worth it? <button id="tell">Just tell me</button>`:`<b>Nobody has bet.</b> ${post?'What do you have now?':'What is your hand worth?'} <button id="tell">Just tell me</button>`;
+ const v=advice(),a=v.a,bt=a.toCall||g.bets[1]?'Raise to':'Bet',nums=`You need ${pc(a.need)} and win about ${about(a.eq)}.`;
+ return`<b>${nm}.</b> ${they} `+(v.bluff?`<b class="go">Bluff: ${bt.toLowerCase()} ${v.to}.</b> ${a.who} folds ${often(v.best.fold)}, you only need ${pc(v.be)}.`:v.act==='raise'?`<b class="go">${bt} ${v.to}.</b> ${v.best.cw>.5?'Worse hands will pay you.':'Most hands fold, and that is fine.'}`:v.act==='close'?`<b class="go">Very close.</b> ${nums} Call or fold, both are fine.`:v.act==='fold'?`<b class="go">Fold.</b> ${nums}`:a.toCall?`<b class="go">Call.</b> ${nums}`:`<b class="go">Check.</b> ${a.eq>.5?'Keep the pot small.':'It is free.'}`)}
 function drawSay(mine){const off=on()||role==='guest'||set.say==='off'||set.coach==='off',h=off?'':comment(mine);$('say').hidden=!h;put('say',h?`<span class="ic" aria-hidden="true">C</span><span><span class="m">${mine&&heat(g)?'':msg+' '}</span>${h}</span>`:'');
- const v=mine&&!off&&set.say==='full'&&set.coach!=='test'?advice():null;for(const k of['fold','call','raise'])$(k).classList.toggle('rec',!!v&&v.act===k);if(v&&v.act==='raise'&&AD.set!==1){AD.set=1;$('amt').value=v.to;lbl()}}
+ if($('tell'))$('tell').onclick=()=>{est=est||{};est.tell=1;draw()};
+ const v=showAdv(mine)?advice():null;for(const k of['fold','call','raise'])$(k).classList.toggle('rec',!!v&&(v.act===k||v.act==='close'&&k!=='raise'))}
+const showAdv=mine=>mine&&!on()&&role!=='guest'&&set.coach!=='off'&&full()&&told();
 // rule-of-thumb chances, rounded from simulated hands: [quiet, they bet, they raise]
-const TH={post:[['strong','Two pair or better','using your own cards',[90,80,65]],['top','Top pair','pairs the highest table card',[80,60,45]],['weak','Small pair','a higher card is on the table',[65,30,20]],['draw','Draw','one card short of a straight or flush',[35,25,25]],['none','Nothing','no pair of your own',[25,15,5]]],
+const TH={post:[['strong','Two pair or better','using your own cards',[90,80,65]],['top','Top pair','pairs the highest table card',[80,60,45]],['weak','Middle or low pair','a higher card is on the table',[65,30,20]],['draw','Draw','one card short of a straight or flush',[35,25,25]],['none','Nothing','no pair of your own',[25,15,5]]],
  pre:[['strong','Strong','pair of 9s or higher, A-K, A-Q, A-J',[70,65,60]],['mid','Medium','small pair, any ace, two cards from 10 up',[60,50,45]],['low','Weak','everything else',[45,35,30]]]};
 const FIT=[['1×',50],['2×',33],['3×',25],['4×',20],['5× +',17]],HT=['stays quiet','bets','raises'];
 const cheat=(rows,k,h)=>`<table class="cheat"><tr><th>You have</th><th>They check</th><th>They bet</th><th>They raise</th></tr>${rows.map(x=>`<tr><td>${x[1]}</td>${x[3].map((n,i)=>`<td class="${x[0]===k&&i===h?'on':''}">${n}%</td>`).join('')}</tr>`).join('')}</table>`;
@@ -384,14 +411,14 @@ function guide(){const tc=g.bets[1]-g.bets[0],x=g.pot/tc,e=est=est||{},post=g.bo
   if(e.f===undefined)h+=`<div class="wl"><span class="lo">Calling costs you<b>${tc}</b></span><span class="wi">You can win the pot<b>${g.pot}</b></span></div><p>How many times does <b>${tc}</b> fit into <b>${g.pot}</b>?</p>`;
   h+=`<div class="hk five">${FIT.map((f,i)=>`<button data-f1="${i}" ${e.f===undefined?'':'disabled'} class="${cls(e.f,i,ok(i))}">${f[0]}</button>`).join('')}</div>`;
   if(e.f!==undefined){const k=x<9?Math.round(x*2)/2:Math.round(x),full=Math.floor(k),z=n=>n===1?'':'es';
-   h+=`<p>${ok(e.f)?'✓':'✗'} About ${k} times. <b>1 win pays for ${k} loss${z(k)}</b>:</p><div class="parts"><span class="win">+${g.pot}</span>${Array.from({length:full},()=>`<span class="los">${x<6?'−'+tc:''}</span>`).join('')}${k-full?'<span class="los" style="flex:.5">½</span>':''}</div><p>Win 1, lose ${k}: you end at about 0. So you need 1 win in ${k+1} hands, <b>at least ${pc(tc/(g.pot+tc))}</b>.</p>${phone()&&!e.n?'<button class="main" id="gn" style="width:100%">Got it, next</button>':''}`}
+   h+=`<p>${ok(e.f)?'✓':'✗'} About ${k} times. <b>1 win pays for ${k} loss${z(k)}</b>:</p><div class="parts"><span class="win">+${g.pot}</span>${Array.from({length:full},()=>`<span class="los">${x<6?'−'+tc:''}</span>`).join('')}${k-full?'<span class="los" style="flex:.5">½</span>':''}</div><p>Win 1, lose ${k} = break even. You need <b>${pc(tc/(g.pot+tc))}</b>.</p>${phone()&&!e.n?'<button class="main" id="gn" style="width:100%">Got it, next</button>':''}`}
   h+='</div>'}
  if(!tc||e.f!==undefined&&(e.n||!phone())){h+=`<div class="st"><b>${num(n0+1)}Your hand</b>${e.h===undefined?'<p class="ask1">What do you really have?</p>':''}<div class="hk ${post?'po':''}">${rows.map(q=>`<button data-h1="${q[0]}" ${e.h===undefined?'':'disabled'} class="${cls(e.h,q[0],q[0]===(e.h!==undefined&&holding(g).k))}">${q[1]}<small>${q[2]}</small></button>`).join('')}</div>`;
   if(e.h!==undefined){const o=holding(g);h+=`<p>You have <b>${o.t}</b>.${o.note||''}</p>`}h+='</div>'}
  if(e.h!==undefined){const o=holding(g),a=e.a=advice().a,t=heat(g),base=rows.find(q=>q[0]===o.k)[3][t],lo=a.eq*100<base-9,hi=a.eq*100>base+9;
-  const go=advice().act!=='fold',bet=advice().act==='raise';
-  h+=`<div class="st"><b>${num(n0+2)}What ${on()?'they':g.who} did</b><p>${t?`They ${t>1?'raised. That shows a lot of strength':'bet. That shows some strength'}, so your chance drops.`:'No bet so far, so they showed no strength.'} Starting value: <b>${base}%</b>.${lo||hi?` In this hand it is ${lo?'lower':'higher'}: the exact cards and earlier bets matter too.`:''}</p></div>
-  <div class="st"><b>${num(n0+3)}Compare</b>${duel(a,about(a.eq))}<p><b>${a.toCall?(go?(bet?`You win more often than you need: raise to ${advice().to}.`:'You win more often than you need: call.'):'You win less often than you need: fold.'):bet?`You are often ahead: bet ${advice().to}.`:'Checking is free, and a safe choice here.'}</b></p></div>`}
+  const v=advice(),ph=phone(),lab=rows.find(q=>q[0]===o.k),W=on()?'They':g.who;
+  if(!ph)h+=`<div class="st"><b>${num(n0+2)}What ${W} did</b><p>${lab[1]} usually wins ${lab[3][0]}%. ${t?`${W} ${t>1?'raised':'bet'}, so now about <b>${base}%</b>.`:`${W} showed no strength, so that stays.`}${lo||hi?` In this hand it is ${lo?'lower':'higher'}, because the exact cards and bets matter too.`:''}</p></div>`;
+  h+=`<div class="st"><b>${num(n0+(ph?2:3))}Compare</b>${duel(a,about(a.eq))}<p><b>${v.bluff?`Bluff to ${v.to}: they fold often enough.`:v.act==='raise'?`${a.toCall?'Raise to':'Bet'} ${v.to}: you are often ahead.`:v.act==='close'?'Very close: call or fold, both are fine.':a.toCall?(v.act==='fold'?'You win less often than you need: fold.':'You win more often than you need: call.'):'Check: it is free.'}</b></p>${ph?`<p class="why">${lab[1]} usually wins ${lab[3][0]}%.${t?` After a ${t>1?'raise':'bet'}: ${base}%.`:''}${lo||hi?` This hand: ${pc(a.eq)}.`:''}</p>`:''}</div>`}
  const d=[];if(e.f!==undefined)if(e.n||!phone())d.push(`You need <b>${pc(tc/(g.pot+tc))}</b>`);if(e.h!==undefined){const o=holding(g);d.push(`${e.h===o.k?'✓':'✗ It is:'} ${rows.find(q=>q[0]===o.k)[1]}${o.note?' (1 pair shared)':''}`)}
  return(d.length?`<div class="done">${d.map(z=>`<span>${z}</span>`).join('')}</div>`:'')+h}
 function lastLine(){const m=log.length&&log[log.length-1].match(/class="v (\w+)".*?<h3>(.*?)<\/h3>/);return m?`<button class="last ${m[1]}" id="lst">Last move: <b>${m[2]}</b> · see why ›</button>`:''}
@@ -406,7 +433,7 @@ function quick(){
  if(est){const d=a.outs;h+=`<p style="margin:6px 0 0">${d?`You have ${d.t}: ${d.n} outs × 2 = <b>${d.n*2}%</b> to hit on the next card.`:a.cards?`You hold: <b>${CAT[a.made].toLowerCase()}</b>. Worth more after a check, less after a bet or raise.`:'Before the flop: big pair <b>80%</b>, ace-king <b>65%</b>, low cards <b>35%</b> against a random hand.'}</p>`}
  else h+='<div class="dim">Guess first, then act. You can also skip it.</div>';
  if(S.en)h+=`<div class="dim">Good guesses: ${S.es||0} of ${S.en}</div>`;
- $('tb').innerHTML=h;$('tb').querySelectorAll('[data-e]').forEach(b=>b.onclick=()=>{const i=+b.dataset.e,a=analyse(g,[]);est={i,a};S.en=(S.en||0)+1;if(a.eq>=BK[i][0]-.03&&a.eq<=BK[i][1]+.03)S.es=(S.es||0)+1;draw()})}
+ $('tb').innerHTML=h;$('tb').querySelectorAll('[data-e]').forEach(b=>b.onclick=()=>{const i=+b.dataset.e,a=advice().a;est={i,a};S.en=(S.en||0)+1;if(a.eq>=BK[i][0]-.03&&a.eq<=BK[i][1]+.03)S.es=(S.es||0)+1;draw()})}
 const COL=[[500,'#2a2f36','#f6c667','#111'],[100,'#1f5fa8','#fbf5e6','#123a68'],[25,'#2f9a62','#fbf5e6','#1a5a39'],[5,'#d94f37','#fbf5e6','#7c2415']];
 const chip=(n,t='')=>{if(!n)return'';let r=n,o=[];for(const c of COL)while(r>=c[0]&&o.length<7){r-=c[0];o.push(c)}return`<span class="stack">${o.map((c,i)=>`<span class="chip" style="--c1:${c[1]};--c2:${c[2]};--c3:${c[3]};animation-delay:${i*40}ms"></span>`).join('')}</span>${t}${n}`};
 const put=(id,h)=>{const e=$(id);if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h}};
@@ -417,8 +444,8 @@ const face=k=>{const F={ada:['#3f7f8c','#e9b893','<path d="M14 62V28a18 19 0 0 1
  you:['#2f8f7c','#f0c6a2','','<path d="M16 28q-1-17 16-17t16 17q-5-2-8-8-9 6-24 8" fill="#5b3c26"/>','#f47b5c']}[k];
  if(!F)return'<svg class="face" viewBox="0 0 64 64" aria-hidden="true"><path fill="#26343a" d="M0 0h64v64H0z"/><text x="32" y="46" text-anchor="middle" font-size="40" font-weight="800" fill="#f6c667" font-family="Georgia,serif">?</text></svg>';
  return`<svg class="face" viewBox="0 0 64 64" aria-hidden="true"><path fill="${F[0]}" d="M0 0h64v64H0z"/>${F[2]}<path d="M8 66q2-16 24-16t24 16" fill="${F[4]}"/><path d="M26 42h12v10q-6 5-12 0z" fill="${F[1]}" style="filter:brightness(.88)"/><ellipse cx="32" cy="31" rx="14" ry="16" fill="${F[1]}"/><g fill="#22201f"><circle cx="26" cy="31" r="1.9"/><circle cx="38" cy="31" r="1.9"/></g>${['ada','nina','you'].includes(k)?'<path d="M27 39q5 4 10 0" stroke="#9c4a3c" stroke-width="2.2" fill="none" stroke-linecap="round"/>':''}${F[3]}</svg>`};
-let opp='ada',hid=null,guess=null,R=S.R=S.R||{};const fresh=()=>({f:0,b:0,a:0,c:0});
-function newOpp(k){document.body.classList.remove('pick');opp=k;guess=null;if(k==='myst'){delete MT.myst;const a=Object.keys(STY);hid=a[Math.random()*a.length|0];R.myst=fresh()}else hid=null;S.opp=k;if(g&&!g.over&&!log.length&&!on()&&!role){g.over=true;deal()}else drawOpp()}
+let opp='ada',hid=null,guess=null,R=S.rv===2?S.R||{}:{};S.R=R;S.rv=2;const fresh=()=>({f:0,b:0,a:0,c:0});
+function newOpp(k){document.body.classList.remove('pick');opp=k;guess=null;if(k==='myst'){delete MT.myst;const a=Object.keys(STY);hid=a[Math.random()*a.length|0];R.myst=fresh()}else hid=null;S.opp=k;if(g&&!g.over&&(!log.length||k==='myst'&&g.fk==='myst')&&!on()&&!role){g.over=true;deal()}else if(g&&$('say'))draw()}
 const MT=S.m=S.m||{},two=()=>[START,START];let fm=two();
 const chips=()=>{const m=MT[opp];return set.stack==='fresh'||!m||!m[0]||!m[1]?two():m};
 const fair=()=>opp==='myst'?newHand(dealer,STY[hid],STY.ada,'Mystery player',chips()):newHand(dealer,STY[opp],STY[opp],STY[opp].name,chips());
@@ -426,11 +453,11 @@ const done=()=>g.over&&(set.stack!=='fresh'||on())&&(g.end||g.stack).some(x=>!x)
 function drawOpp(){const off=on()||role==='guest';$('opps').hidden=off;$('reads').hidden=off||!set.reads;if(off)return;
  put('opps',[...Object.entries(STY).map(([k,v])=>[k,v.name,v.tag]),['myst','Mystery','Read them']].map(([k,n,t])=>`<button data-o="${k}" aria-pressed="${k===opp}">${face(k)}${n}<small>${t}</small></button>`).join(''));
  $('opps').querySelectorAll('button').forEach(b=>b.onclick=()=>newOpp(b.dataset.o));
- const q=R[opp]=R[opp]||fresh(),n=opp==='myst'?'the mystery player':STY[opp].name,m=(t,x,y)=>`<div class="meter"><span>${t}</span><b>${y?`${x} of ${y}`:'no data yet'}</b></div>${y?`<div class="bar"><i style="width:${pc(x/y)}"></i></div>`:''}`;
- put('reads',`<h2>Reading ${n}</h2>${m('Folds when you bet',q.f,q.b)}${m('Bets when they could check',q.a,q.c)}${q.b+q.c<8?'<p class="dim">Keep playing. Patterns show after about 10 moves.</p>':`<p class="irl"><b>${q.b>3&&q.f/q.b>.42?'They fold a lot: bluff more.':q.c>3&&q.a/q.c>.43?'They bet a lot: call more.':q.b>3&&q.f/q.b<.2?'They rarely fold: no bluffs, only good hands.':'No clear pattern: trust the numbers.'}</b></p>`}`
-  +(opp!=='myst'?'':guess?`<p><b>${guess===hid?'Good read!':'Not quite.'} They play like ${STY[hid].name}: ${STY[hid].tag.toLowerCase()}.</b> ${STY[hid].tip}</p><div class="row"><button class="main" id="again">New mystery player</button></div>`
+ const wait=g&&!g.over&&g.fk&&g.fk!==opp,sk=wait?g.fk:opp,nmOf=k=>k==='myst'?'the mystery player':STY[k].name,q=R[sk]=R[sk]||fresh(),n=nmOf(sk),m=(t,x,y)=>`<div class="meter"><span>${t}</span><b>${y?`${x} of ${y}`:'no data yet'}</b></div>${y?`<div class="bar"><i style="width:${pc(x/y)}"></i></div>`:''}`;
+ put('reads',`<h2>Reading ${n}</h2>${m('Folds when you bet',q.f,q.b)}${m('Bets when they could check',q.a,q.c)}${q.b<8&&q.c<8?`<p class="dim">Too early to tell (${Math.max(q.b,q.c)} of 8 situations).</p>`:`<p class="irl"><b>${q.b>=8&&q.f/q.b>.5?'They fold a lot: bluff more.':q.b>=8&&q.f/q.b<.25?'They rarely fold: no bluffs, only good hands.':q.c>=8&&q.a/q.c>.4?'They bet a lot: call more.':'No clear pattern: trust the numbers.'}</b></p>`}${wait?`<p class="dim">${nmOf(opp)[0].toUpperCase()+nmOf(opp).slice(1)} joins next hand.</p>`:''}`
+  +(sk!=='myst'||wait?'':guess?`<p><b>${guess===hid?'Good read!':'Not quite.'} They play like ${STY[hid].name}: ${STY[hid].tag.toLowerCase()}.</b> ${STY[hid].tip}</p><div class="row"><button class="main" id="again">New mystery player</button></div>`
   :`<p><b>Your read: what type is this?</b></p><div class="row">${Object.entries(STY).map(([k,v])=>`<button data-g="${k}">${v.tag}</button>`).join('')}</div>`));
- const wr=(S.w||{})[opp];if(wr)$('reads').insertAdjacentHTML('beforeend',`<div class="meter"><span>Matches won : lost</span><b>${wr[0]} : ${wr[1]}</b></div>`);
+ const wr=(S.w||{})[sk];if(wr)$('reads').insertAdjacentHTML('beforeend',`<div class="meter"><span>Matches won : lost</span><b>${wr[0]} : ${wr[1]}</b></div>`);
  $('reads').querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>{guess=b.dataset.g;drawOpp()});if($('again'))$('again').onclick=()=>newOpp('myst')}
 function celebrate(n){$('winbox').innerHTML=`<div id="win" aria-hidden="true">+${n}${Array.from({length:16},(_,i)=>`<i style="--x:${Math.round(Math.cos(i*.3927)*(110+i%3*45))}px;--y:${Math.round(Math.sin(i*.3927)*(90+i%3*35))}px"></i>`).join('')}</div>`}
 const foe=()=>on()?'Friend':g.who||'Bot';
@@ -439,7 +466,7 @@ const evs=(a,rs)=>`<table>${a.toCall?'<tr><td>Fold</td><td>0</td></tr>':''}<tr><
 const uniq=rs=>rs.filter((r,i)=>rs.findIndex(q=>q.to===r.to)===i).sort((x,y)=>x.to-y.to);
 const phone=()=>innerWidth<=600,sizing=v=>document.body.classList.toggle('sizing',v);
 let amtKey=null,amtN=0;
-function lbl(){const tc=g.bets[1]-g.bets[0],to=+$('amt').value;const sm=phone()&&!document.body.classList.contains('sizing');$('raise').textContent=sm?(tc||g.bets[1]?'Raise …':'Bet …'):(tc||g.bets[1]?'Raise to ':'Bet ')+to+(to===limits(g,0).max?' (all in)':'')}
+function lbl(){const tc=g.bets[1]-g.bets[0],to=+$('amt').value;const sm=phone()&&!document.body.classList.contains('sizing');$('raise').textContent=sm?(tc||g.bets[1]?'Raise':'Bet')+($('raise').classList.contains('rec')?' '+to:'')+' …':(tc||g.bets[1]?'Raise to ':'Bet ')+to+(to===limits(g,0).max?' (all in)':'')}
 function draw(){const mine=!g.over&&!busy&&g.turn===0,tc=g.bets[1]-g.bets[0],L=limits(g,0);
  for(const p of[0,1]){$('i'+p).textContent=(g.over&&g.end?g.end:g.stack)[p]+' chips';$('d'+p).hidden=g.dealer!==p;put('b'+p,g.over?'':chip(g.bets[p]));
   $('s'+p).className='seat'+(g.over?((p?-g.net:g.net)>0?' won':(p?-g.net:g.net)<0?' lost':''):g.turn===p?' on':'')}
@@ -450,25 +477,25 @@ function draw(){const mine=!g.over&&!busy&&g.turn===0,tc=g.bets[1]-g.bets[0],L=l
  $('made').textContent=g.board.length?CAT[cat(score([...g.hole[0],...g.board]))]+(holding(g).note?' (one pair is shared)':''):'';
  $('opp').textContent=foe();put('av1',on()?'♠\uFE0E':face(g.fk||opp));put('av0',face('you'));drawOpp();document.body.classList.toggle('turn',mine&&!on()&&set.coach!=='off');document.body.classList.toggle('mp',on());drawTurn(mine);$('play').hidden=g.over;$('next').hidden=!g.over;$('next').textContent=done()?'New match':'Next hand';for(const b of $('play').querySelectorAll('button,input'))b.disabled=!mine;
  $('call').textContent=tc>0?'Call '+tc:'Check';$('fold').disabled=!mine||tc<=0;
- if(mine){$('raise').hidden=$('sizing').hidden=!L.can;$('amt').min=L.min;$('amt').max=L.max;if(amtKey!==g||amtN!==g.pot){amtKey=g;amtN=g.pot;$('amt').value=set.bet==='chips'?L.min:sizeTo(g,0,.65)}lbl()}
+ if(mine){$('raise').hidden=$('sizing').hidden=!L.can;$('amt').min=L.min;$('amt').max=L.max;const rv=showAdv(true)&&advice().act==='raise'?advice().to:0,ak=[g.pot,g.board.length,rv,set.bet].join();if(amtKey!==g||amtN!==ak){amtKey=g;amtN=ak;$('amt').value=rv||(set.bet==='chips'?L.min:sizeTo(g,0,.67))}lbl()}
  const old=log.slice(0,-1).reverse().join('');$('coach').innerHTML=(log.length?log[log.length-1]+(old?`<details class="v"><summary>Earlier in this hand</summary>${old}</details>`:''):'')||(on()?'<span class="dim">The coach is off against friends, because it can only judge the built-in players.</span>':'<span class="dim">After your move I show you if it was a good one.</span>');
  $('net').textContent=ch(on()?mnet:S.net);$('acc').textContent=S.n?`${pc(S.good/S.n)} of ${S.n}`:'none yet';$('lost').textContent=Math.round(S.lost)+' chips';
  try{localStorage.setItem('poker-coach',JSON.stringify(S))}catch{}}
-function end(){S.net+=g.net;MT[opp===g.fk?opp:g.fk]=g.end;if(done()){const w=S.w=S.w||{},k=g.fk;w[k]=w[k]||[0,0];w[k][g.end[0]?0:1]++}msg+=endText()}
+function end(){S.net+=g.net;MT[g.fk]=g.end;if(done()){const w=S.w=S.w||{},k=g.fk;w[k]=w[k]||[0,0];w[k][g.end[0]?0:1]++}msg+=endText()}
 function endText(){const n=g.net,A=!on()&&set.reveal&&g.folded===0&&g.board.length===5?score([...g.hole[0],...g.board])-score([...g.hole[1],...g.board]):0;return(A>0?`You had the better hand this time. ${g.who}’s cards are only shown so you can learn. `:'')+(g.show?` You: ${CAT[cat(g.show[0])]}. ${foe()}: ${CAT[cat(g.show[1])]}. `:' ')+(n>0?`You win ${n} chips.`:n<0?`You lose ${-n} chips.`:'You break even.')+(done()?(g.net>0?` ${foe()} has no chips left. You win the match!`:' You have no chips left. The match is over.'):'')}
 function step(){if(g.over){busy=false;end();return draw()}
- if(g.turn===1){busy=true;draw();const h=g;setTimeout(()=>{if(g!==h||on())return;msg=botMove(g);const q=R[opp]=R[opp]||fresh(),d=g.did;if(d.tc){q.b++;if(d.type==='fold')q.f++}else{q.c++;if(d.type==='raise')q.a++}step()},{slow:1500,normal:700,fast:200}[set.speed])}else{busy=false;draw()}}
-const alts=()=>limits(g,0).can?[.5,1].map(f=>sizeTo(g,0,f)):[];
+ if(g.turn===1){busy=true;draw();const h=g;setTimeout(()=>{if(g!==h||on())return;msg=botMove(g);const q=R[h.fk]=R[h.fk]||fresh(),d=h.did;if(d.blind);else if(d.tc){q.b++;if(d.type==='fold')q.f++}else{q.c++;if(d.type==='raise')q.a++}step()},{slow:1500,normal:700,fast:200}[set.speed])}else{busy=false;draw()}}
 function move(type){if(g.over||busy||g.turn)return;document.body.classList.remove('old');sizing(false);const to=+$('amt').value;if(type==='raise'&&!limits(g,0).can)return;if(type==='fold'&&g.bets[1]<=g.bets[0])return;
  if(role==='guest'){if(on()){busy=true;send({t:'act',type,to});draw()}return}if(on())return mact(type,to);
- const A=alts(),a=analyse(g,type==='raise'?[to,...A]:[to,...A].slice(0,A.length?3:0)),v=judge(a,type),name=['Preflop','','','Flop','Turn','River'][g.board.length];
+ const rc=advice();let a=rc.a;if(type==='raise'){const same=a.raise.find(q=>q.to===to),x=same?a:analyse(g,[to,...a.raise.map(q=>q.to)]);a={...a,raise:same?[same,...a.raise]:x.raise}}
+ const v=judge(a,type,rc);last=a;const name=['Preflop','','','Flop','Turn','River'][g.board.length];
  S.n++;if(v.k!=='bad')S.good++;S.lost+=v.loss;
- const beat=a.eq>=a.need,short=a.toCall&&type!=='raise'?(beat?'You win more often than you need.':'You win less often than you need.'):type==='raise'?(v.k==='bad'?'Better hands call, worse hands fold.':a.eq>.55?'Worse hands can pay you.':'This earns when they fold.'):v.k==='ok'?'You are often ahead. Make them pay.':'No bet to pay, so you see the next card for free.';
- log.push(`<div class="v ${v.k}"><h3>${v.title}</h3>${duel(a,about(a.eq))}<p>${short}</p><details><summary>${name}: why?</summary><p>${v.text}</p><p class="irl"><b>At a real table:</b> ${live(a,type)}</p>${evs(a,uniq(type==='raise'?a.raise:a.raise.slice(1)))}</details></div>`);est=null;
+ const short=a.toCall&&type!=='raise'?(rc.close?'Nearly equal, so both are fine.':a.eq>=a.need?'You win more often than you need.':'You win less often than you need.'):type==='raise'?(v.k==='bad'?'Better hands call, worse hands fold.':a.raise[0].cw>.5?'Worse hands can pay you.':'This earns when they fold.'):v.k==='ok'?(rc.bluff?'They fold often enough for a bluff.':'You are often ahead. Make them pay.'):'No bet to pay, so you see the next card for free.';
+ log.push(`<div class="v ${v.k}"><h3>${v.title}</h3>${duel(a,about(a.eq))}<p>${short}</p><details><summary>${name}: why?</summary><p>${v.text}</p><p class="irl"><b>At a real table:</b> ${live(a,type)}</p>${evs(a,uniq(a.raise))}</details></div>`);est=null;
  msg='';act(g,type,to);step()}
 let Z,pr=false;
 const choices=(right,cand)=>[right,...cand.filter(x=>x>0&&x!==right).sort(()=>Math.random()-.5).slice(0,2)].sort((a,b)=>a-b);
-function newPuzzle(){Z=puzzle();Z.step=0;Z.ans=[];Z.o1=choices(Z.n,[Z.n-3,Z.n-2,Z.n+2,Z.n+4]);Z.o2=choices(Z.need,[Z.need*2,Z.need+10,Z.need+20]);drawP()}
+function newPuzzle(){Z=puzzle();Z.step=0;Z.ans=[];Z.o1=choices(Z.n,[Z.n-3,Z.n-2,Z.n+2,Z.n+4]);{const q=Z.need,bad=Math.round(Z.bet/(Z.final-Z.bet)*100),lo=[q-5,q-10,Math.round(q/2)].filter(x=>x>0),hi=[q+5,q+10,q+15],pick=x=>x[Math.random()*x.length|0],o=new Set([q]);if(bad!==q)o.add(bad);if(o.size<3)o.add(pick(lo));while(o.size<3)o.add(pick(hi));if(Math.random()<.5&&[...o].every(x=>x>=q)){const t=pick(lo);if(t!==q){o.delete([...o].pop());o.add(t)}}Z.o2=[...o].sort((a,b)=>a-b)}drawP()}
 function outs(){const by={};Z.win.forEach(x=>(by[x.k]=by[x.k]||[]).push(x.c));return Object.keys(by).sort((a,b)=>by[b].length-by[a].length).map(k=>`<div class="dim">${by[k].length} × ${CAT[k].toLowerCase()}</div><div class="outs">${by[k].sort((a,b)=>su(a)-su(b)||b-a).map(card).join('')}</div>`).join('')}
 function drawP(){const z=Z,B=(o,f)=>`<div class="row">${o.map(x=>`<button data-a="${x}">${f(x)}</button>`).join('')}</div>`,w=Math.round(z.w);
  const Q=(i,q,opts,f,right,expl)=>{if(z.step<i)return'';if(z.step===i)return`<div class="q now"><b>${i+1}. ${q}</b>${B(opts,f)}</div>`;const ok=z.ans[i]===String(right);return`<div class="q ${i===z.step-1?'now':''} ${ok?'good':'bad'}"><b>${i+1}. ${q}</b><p><b class="t">${ok?'Correct':'Not quite'}: ${f(right)}</b></p>${expl}</div>`};
@@ -476,9 +503,9 @@ function drawP(){const z=Z,B=(o,f)=>`<div class="row">${o.map(x=>`<button data-a
  $('practice').innerHTML=`<div class="felt${still}">${P(z.bot,'Bot','',CAT[z.now[1]]+', winning now','♠')}<div class="cards" style="margin-top:18px">${z.board.map(card).join('')}${card()}</div><div style="margin:10px 0 16px">One card is still to come.</div>${P(z.me,'You','h',CAT[z.now[0]]+', losing now','♥')}</div>
  <p class="ask">The pot was <b>${z.pot}</b>. The bot bets <b>${z.bet}</b>.<br>Call ${z.bet} or fold?</p>`
  +Q(0,'How many cards would make you win?',z.o1,x=>x+' cards',z.n,`${outs()}<p>These are your “outs”. There are 44 unseen cards, so you win ${z.n} out of 44 times. That is about <b>${w}%</b>.</p><p class="dim">Shortcut at the table: outs × 2 = ${z.n*2}%. Close enough.</p>`)
- +Q(1,'What share of the final pot do you pay?',z.o2,x=>x+'%',z.need,`<p>Final pot: ${z.pot} + ${z.bet} from the bot + ${z.bet} from you = 200. You pay ${z.bet} of 200, which is <b>${z.need}%</b>.</p><p class="dim">That is your price. You must win more often than this.</p>`)
+ +Q(1,'What share of the final pot do you pay?',z.o2,x=>x+'%',z.need,`<p>Final pot: ${z.pot} + ${z.bet} from the bot + ${z.bet} from you = ${z.final}. You pay ${z.bet} of ${z.final}, which is <b>${z.need}%</b>.</p><p class="dim">That is your price. You must win more often than this.</p>`)
  +Q(2,'So, call or fold?',['call','fold'],x=>x==='call'?'Call':'Fold',z.call?'call':'fold',`${bar({eq:z.w/100,need:z.need/100,toCall:z.bet})}<p>You win ${w}% and need ${z.need}%. ${z.call?'More than you need, so call.':'Less than you need, so fold.'}</p>
- <p><b>The EV:</b> imagine calling once for each of the 44 cards.</p><table class="sum"><tr><td>${z.n} times you win ${200-z.bet}</td><td>+${z.n*(200-z.bet)}</td></tr><tr><td>${44-z.n} times you lose ${z.bet}</td><td>−${(44-z.n)*z.bet}</td></tr><tr><td>Total after 44 hands</td><td>${ch(z.total)}</td></tr><tr><td>EV per call (total ÷ 44)</td><td>${ch(z.total/44)} chips</td></tr></table><p class="dim">EV is just your average result per hand. Plus means call, minus means fold.</p>`)
+ <details ${phone()?'':'open'}><summary>Show the maths</summary><p>Imagine calling once for each of the 44 cards.</p><table class="sum"><tr><td>${z.n} times you win ${z.final-z.bet}</td><td>+${z.n*(z.final-z.bet)}</td></tr><tr><td>${44-z.n} times you lose ${z.bet}</td><td>−${(44-z.n)*z.bet}</td></tr><tr><td>Total after 44 hands</td><td>${ch(z.total)}</td></tr><tr><td>EV per call (total ÷ 44)</td><td>${ch(z.total/44)} chips</td></tr></table><p class="dim">EV is just your average result per hand. Plus means call, minus means fold.</p></details>`)
  +`<div class="row"><button id="pnext" class="${z.step>2?'main':''}">${z.step>2?'Next cards':'Skip, new cards'}</button></div><p class="dim">Solved without a mistake: ${S.ps||0} of ${S.pn||0}</p>`;
  $('practice').querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{z.ans.push(b.dataset.a);z.step++;if(z.step===3){S.pn=(S.pn||0)+1;if(z.ans[0]===String(z.n)&&z.ans[1]===String(z.need)&&z.ans[2]===(z.call?'call':'fold'))S.ps=(S.ps||0)+1;draw()}drawP()});
  $('pnext').onclick=()=>{newPuzzle();scrollTo(0,0)}}
