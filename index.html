@@ -2,41 +2,65 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Poker and Chess</title>
 <style>
-:root{--bg:#17212b;--panel:#202d39;--line:#374856;--ink:#eef2f4;--dim:#a5b4bf;--accent:#f0b84b;--good:#62c994;--bad:#f07f6e}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
-main{max-width:1060px;margin:auto;padding:16px;display:grid;gap:16px;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:start}
-header{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:4px 24px;align-items:baseline}h1{font-size:20px;margin:0;margin-right:auto}h2{font-size:16px;margin:0 0 8px}
-header span,.dim{color:var(--dim);font-size:14px}header b{color:var(--ink)}
-section,details{background:var(--panel);border-radius:12px;padding:16px}
-.seat{display:flex;justify-content:space-between;align-items:center;gap:12px}.cards{display:flex;gap:6px;min-height:68px}
-.card{width:48px;height:68px;border-radius:6px;background:#fff;color:#18222b;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:700;font-size:20px;line-height:1.15}
-.card.red{color:#c22f2f}.card.back{background:#41586b}.card.empty{background:none;border:1px dashed var(--line)}
-.mid{margin:16px 0;padding:16px 0;border-block:1px solid var(--line);text-align:center}.mid .cards{justify-content:center;margin-bottom:10px}
-#msg{min-height:48px}button{font:inherit;color:var(--ink);background:#33475a;border:0;border-radius:8px;padding:10px 14px;min-height:44px;cursor:pointer}
-button:hover{filter:brightness(1.15)}button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}button:disabled{opacity:.4;cursor:default}
-.main{background:var(--accent);color:#1d1606;font-weight:600}.row{display:flex;gap:8px;margin-top:12px}.row button{flex:1}.sizes button{padding:6px;font-size:14px}input[type=range]{width:100%;margin-top:12px;accent-color:var(--accent)}
-.v{border-top:1px solid var(--line);padding:12px 0}.v:first-child{border:0;padding-top:0}.v h3{margin:0;font-size:16px}.v p{margin:4px 0 8px}.good h3{color:var(--good)}.bad h3{color:var(--bad)}.ok h3{color:var(--accent)}
-.bar{position:relative;height:12px;border-radius:6px;background:#3a4c5b;margin:6px 0 4px}.bar i{display:block;height:100%;border-radius:6px;background:var(--good)}.bar u{position:absolute;top:-4px;width:3px;height:20px;background:var(--accent)}
-table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}td{padding:3px 0}td:last-child{text-align:right}
-aside{display:grid;gap:16px}summary{cursor:pointer;font-weight:600}li{margin:4px 0}
-@media(max-width:760px){main{grid-template-columns:minmax(0,1fr);padding:10px}}
-.tabs button{padding:8px 14px}.tabs [aria-pressed=true]{background:var(--accent);color:#1d1606;font-weight:600}[hidden]{display:none!important}
-#practice{grid-column:1/-1;max-width:640px;width:100%;margin:auto}.q{border-top:1px solid var(--line);margin-top:16px;padding-top:12px}.q p{margin:6px 0}.q.good b.t{color:var(--good)}.q.bad b.t{color:var(--bad)}
-.outs{display:flex;flex-wrap:wrap;gap:4px;margin:4px 0 10px}.outs .card{width:32px;height:44px;font-size:14px;border-radius:4px}.sum td:last-child{white-space:nowrap}.sum tr:last-child td{border-top:1px solid var(--line);font-weight:700}
-#invite{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}#lk{flex:1 1 220px;min-width:0;font:inherit;font-size:14px;padding:10px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--ink)}
-#chess{grid-column:1/-1;max-width:600px;width:100%;margin:auto}#cs{font-weight:600;min-height:28px;margin-bottom:8px}
-#cb{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));border-radius:6px;overflow:hidden;touch-action:manipulation}#cb button{padding:0;min-height:0;aspect-ratio:1;border-radius:0;position:relative;font-size:min(9vw,52px);line-height:1;color:#151b21;overflow:hidden;font-family:"Segoe UI Symbol","Apple Symbols","DejaVu Sans",sans-serif}
-#cb .lt{background:#c3d0d9}#cb .dk{background:#6f8ba0}#cb .w{color:#fff;-webkit-text-stroke:1px #151b21}#cb .last{box-shadow:inset 0 0 0 4px #f0b84b99}#cb .sel{background:var(--accent)}#cb .to::after{content:"";position:absolute;inset:36%;border-radius:50%;background:#1d5c3f}#cb .to.w::after,#cb .to.b::after{inset:3px;background:none;border:4px solid #1d5c3f;border-radius:50%}</style></head><body><main>
-<header><h1>Poker &amp; Chess</h1><div class="tabs"><button id="tplay" aria-pressed="true">Poker</button> <button id="tprac" aria-pressed="false">Learn EV</button> <button id="tchess" aria-pressed="false">Chess</button></div><span>Result <b id="net"></b></span><span>Good decisions <b id="acc"></b></span><span>EV given away <b id="lost"></b></span></header>
+:root{--bg:#101a1d;--panel:#18262a;--line:#2c4045;--ink:#f5efe2;--dim:#a9b9b7;--accent:#f6c667;--hot:#f47b5c;--good:#6fd6a1;--bad:#ff8d7a;--cream:#fbf5e6;--cw:clamp(46px,14.2vw,70px);--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;min-height:100vh;background:radial-gradient(900px 600px at 30% 0,#1e3438,transparent),var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:1120px;margin:auto;padding:20px;display:grid;gap:18px;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);align-items:start}
+header{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center}h1{font:700 27px/1.1 var(--serif);margin:0}h1 i{color:var(--hot);font-style:normal}h2{font:700 20px/1.2 var(--serif);margin:0 0 12px}
+.tabs{display:flex;gap:4px;padding:4px;border-radius:14px;background:#0b1315;margin-right:auto}.tabs button{background:none;box-shadow:none;padding:6px 16px;min-height:40px;color:var(--dim)}.tabs [aria-pressed=true]{background:var(--cream);color:#1c2526;font-weight:650}
+header>span{color:var(--dim);font-size:13px;line-height:1.25}header>span b{display:block;color:var(--ink);font-size:17px;font-variant-numeric:tabular-nums}.dim{color:var(--dim);font-size:14px}
+button{font:inherit;color:var(--ink);background:#2b4248;border:0;border-radius:12px;padding:10px 14px;min-height:46px;cursor:pointer;box-shadow:0 3px 0 #0007,inset 0 1px 0 #fff2;transition:transform .08s,filter .15s}
+button:hover{filter:brightness(1.1)}button:active{transform:translateY(2px)}button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}button:disabled{opacity:.4;cursor:default;transform:none}
+.main{background:var(--hot);color:#2b0e06;font-weight:700}#call{background:var(--cream);color:#1c2526;font-weight:700}.row{display:flex;gap:10px;margin-top:12px}.row button{flex:1}.sizes button{padding:4px;font-size:14px;min-height:40px;border-radius:20px;box-shadow:none}input[type=range]{width:100%;margin:16px 0 0;height:28px;accent-color:var(--hot)}
+aside{display:grid;gap:14px}aside>section,details,.panel{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px}
+#invite{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}#lk{flex:1 1 220px;min-width:0;font:inherit;font-size:14px;padding:11px;border-radius:12px;border:1px solid var(--line);background:#0b1315;color:var(--ink)}
+/* table */
+.felt{position:relative;border-radius:110px;padding:18px;text-align:center;color:#fff;
+ background:radial-gradient(ellipse at 50% 42%,#2b8573,#17594e 60%,#0e3f38);border:14px solid #5d3a26;
+ box-shadow:0 0 0 2px #2c1a10,0 22px 40px #0008,inset 0 0 0 2px #2c1a10,inset 0 0 0 9px #ffffff0d,inset 0 8px 34px #0009}
+.felt .dim{color:#cfe5dd}.cards{display:flex;gap:6px;justify-content:center}
+.card{width:var(--cw);aspect-ratio:5/7;border-radius:calc(var(--cw)*.13);position:relative;background:linear-gradient(160deg,#fffdf6,#f3ead6);color:#1d2528;box-shadow:0 1px 0 #fff inset,0 4px 9px #0006;font-size:calc(var(--cw)*.42);font-weight:700;line-height:1;animation:deal .34s cubic-bezier(.2,.8,.3,1) backwards}
+.card .ix{position:absolute;left:9%;top:7%;letter-spacing:-.06em}.card .pip{position:absolute;right:8%;bottom:6%;font-size:1.35em}.card.red{color:#cf2f35}
+.card.back{background:repeating-linear-gradient(45deg,#0000 0 5px,#fff3 5px 6px),repeating-linear-gradient(-45deg,#0000 0 5px,#fff3 5px 6px),#b8452f;border:calc(var(--cw)*.07) solid var(--cream)}
+.card.empty{background:#0002;border:2px dashed #ffffff30;box-shadow:none;animation:none}
+.cards .card:nth-child(2){animation-delay:.07s}.cards .card:nth-child(3){animation-delay:.14s}@keyframes deal{from{opacity:0;transform:translateY(-34px) rotate(-9deg)}}
+.seat{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:0 12px}.seat .bet,.seat .made{width:100%}.plate{display:flex;align-items:center;gap:10px;background:#0b1517;border-radius:30px;padding:5px 18px 5px 5px;text-align:left;line-height:1.2;box-shadow:0 4px 10px #0007}
+.av{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--cream);color:#1d2528;font-size:21px}.av.h{color:#cf2f35}.plate small{display:block;color:#cfdcd8;font-size:13px;font-variant-numeric:tabular-nums}
+.dl{width:24px;height:24px;border-radius:50%;background:var(--accent);color:#33240a;font-size:13px;font-weight:800;display:grid;place-items:center}
+.seat.on .plate{box-shadow:0 0 0 3px var(--accent),0 4px 16px #0008}.seat.won .card{box-shadow:0 0 0 3px var(--accent),0 0 24px #f6c667aa}.seat.lost .cards{opacity:.55}
+.bet{min-height:26px;margin:5px 0;display:flex;align-items:center;justify-content:center;gap:7px;font-weight:700;font-variant-numeric:tabular-nums}
+.chip{width:24px;height:24px;border-radius:50%;flex:none;background:radial-gradient(circle,#fbf5e6 0 27%,#0000 29%),repeating-conic-gradient(#fbf5e6 0 24deg,#d94f37 24deg 60deg);box-shadow:0 2px 0 #7c2415,0 4px 5px #0006}
+#pot{display:inline-flex;align-items:center;gap:8px;background:#0005;border-radius:20px;padding:5px 16px 5px 7px;margin:12px 0 4px}#msg{min-height:24px;max-width:400px;margin:auto}.made{min-height:22px;margin-top:5px}
+#tip{margin-top:16px;padding:10px 16px;border-radius:12px;background:var(--panel);border:1px solid var(--line);font-weight:650}#tip.good{color:var(--good)}#tip.bad{color:var(--bad)}#tip.ok{color:var(--accent)}
+.still .card{animation:none}
+/* coach */
+.v{border-top:1px solid var(--line);padding:14px 0}.v:first-child{border:0;padding-top:0}.v h3{margin:0;font-size:18px}.v p{margin:4px 0 10px}.good h3{color:var(--good)}.bad h3{color:var(--bad)}.ok h3{color:var(--accent)}
+.bar{position:relative;height:16px;border-radius:8px;background:#0b1315;margin:8px 0 6px}.bar i{display:block;height:100%;border-radius:8px;background:linear-gradient(90deg,#3aa77a,var(--good))}.bar u{position:absolute;top:-4px;width:4px;height:24px;border-radius:2px;background:var(--accent)}
+table{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}td{padding:5px 0;border-bottom:1px solid var(--line)}td:last-child{text-align:right;font-weight:650;white-space:nowrap}summary{cursor:pointer;font-weight:650}li{margin:4px 0}
+/* learn */
+#practice,#chess{grid-column:1/-1;max-width:640px;width:100%;margin:auto}.q{background:var(--panel);border:1px solid var(--line);border-radius:18px;margin-top:14px;padding:16px 18px}.q p{margin:6px 0}.q.good b.t{color:var(--good)}.q.bad b.t{color:var(--bad)}.q.good{border-color:#3d7d61}.q.bad{border-color:#8a4a3f}
+.ask{font-size:18px;text-align:center;margin:18px 0 0}.outs{--cw:38px;display:flex;flex-wrap:wrap;gap:5px;margin:6px 0 12px}.sum tr:last-child td{border:0;font-weight:700;font-size:17px}
+/* chess */
+.cp{display:flex;align-items:center;gap:10px;min-height:48px;margin:8px 0}.cp .av{width:42px;height:42px;font-size:27px}.cp .av.k{background:#26343a;color:#fff}.cap{color:var(--dim);font-size:19px;line-height:1;letter-spacing:-2px;min-height:19px}
+#cs{font:700 20px/1.3 var(--serif);min-height:30px;text-align:center}#cb{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));border:12px solid #5d3a26;border-radius:14px;box-shadow:0 0 0 2px #2c1a10,0 20px 36px #0008;touch-action:manipulation}
+#cb button{padding:0;min-height:0;aspect-ratio:1;border-radius:0;box-shadow:none;transform:none;position:relative;font-size:min(9.6vw,62px);line-height:1;color:#23292c;overflow:hidden;font-family:"Segoe UI Symbol","Apple Symbols","DejaVu Sans",sans-serif;text-shadow:0 2px 2px #0005}
+#cb .lt{background:#efd9b4}#cb .dk{background:#b17c4f}#cb .w{color:#fffaf0;-webkit-text-stroke:1.2px #3a2a1e}#cb .b{-webkit-text-stroke:.6px #00000080}#cb .lt.last{background:#f3d675}#cb .dk.last{background:#d3a53f}#cb .sel{background:#7fb89b!important}#cb .chk{background:radial-gradient(circle,#ff5a45,#d9482f88)!important}
+#cb .to::after{content:"";position:absolute;inset:35%;border-radius:50%;background:#1f5d4acc}#cb .to.w::after,#cb .to.b::after{inset:3px;background:none;border:5px solid #1f5d4acc}
+#cb button::before{content:attr(data-c);position:absolute;left:4px;top:3px;font:700 11px/1 system-ui;color:#4a2d18;-webkit-text-stroke:0;text-shadow:none}#cb .dk::before{color:#fff3dc}
+@media(max-width:800px){#ns{flex:1;font-size:13px;line-height:1.3}#lk:not([hidden])~#ns{flex-basis:100%}main{grid-template-columns:minmax(0,1fr);padding:12px;gap:14px}.felt{border-radius:56px;border-width:10px;padding:16px 8px}h1{width:100%;font-size:23px}.tabs{width:100%}.tabs button{flex:1;padding:6px}header>span{flex:1}#cb{border-width:7px}#cb button::before{font-size:9px;left:2px;top:2px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body><main>
+<header><h1>Poker <i>&amp;</i> Chess</h1><div class="tabs"><button id="tplay" aria-pressed="true">Poker</button> <button id="tprac" aria-pressed="false">Learn EV</button> <button id="tchess" aria-pressed="false">Chess</button></div><span>Result <b id="net"></b></span><span>Good decisions <b id="acc"></b></span><span>EV given away <b id="lost"></b></span></header>
 <div id="invite"><button id="inv">Invite a friend</button><input id="lk" readonly hidden aria-label="Invite link"><span id="ns" class="dim" role="status">Play poker or chess together. No account needed.</span></div>
 <section id="practice" hidden></section>
-<section id="chess" hidden><div class="dim" id="cw"></div><div id="cs" role="status"></div><div id="cb"></div>
+<section id="chess" hidden><div class="dim" id="cw" hidden></div><div id="cs" role="status"></div><div class="cp" id="p1"></div><div id="cb"></div><div class="cp" id="p0"></div>
 <div id="cp" hidden><div class="row"><button data-p="q">Queen</button><button data-p="r">Rook</button><button data-p="b">Bishop</button><button data-p="n">Knight</button></div></div>
 <div class="row"><button id="cn"></button></div><p class="dim" id="cm"></p></section>
-<section id="table">
-<div class="seat"><div><b id="opp">Bot</b> <span class="dim" id="i1"></span></div><div class="cards" id="c1"></div></div>
-<div class="mid"><div class="cards" id="board"></div><b id="pot"></b><div id="msg" role="status"></div></div>
-<div class="seat"><div><b>You</b> <span class="dim" id="i0"></span><div id="made" class="dim"></div></div><div class="cards" id="c0"></div></div>
+<section id="table"><div class="felt">
+<div class="seat" id="s1"><div class="cards" id="c1"></div><div class="plate"><span class="av ">♠&#xFE0E;</span><div><b id="opp">Bot</b><small id="i1"></small></div><span class="dl" id="d1" title="Dealer">D</span></div><div class="bet" id="b1"></div></div>
+<div class="cards" id="board"></div><b id="pot"></b><div id="msg" role="status"></div>
+<div class="seat" id="s0"><div class="bet" id="b0"></div><div class="cards" id="c0"></div><div class="plate"><span class="av h">♥&#xFE0E;</span><div><b>You</b><small id="i0"></small></div><span class="dl" id="d0" title="Dealer">D</span></div><div id="made" class="made"></div></div></div>
+<div id="tip" hidden></div>
 <div id="play"><div class="row"><button id="fold">Fold</button><button id="call"></button><button id="raise" class="main"></button></div>
 <div id="sizing"><input type="range" id="amt" aria-label="Bet size" step="5"><div class="row sizes"><button data-f=".5">½ pot</button><button data-f=".75">¾ pot</button><button data-f="1">Pot</button><button data-f="99">All in</button></div></div>
 <div class="row"><button id="hint">Show me the odds first</button></div></div>
@@ -208,20 +232,25 @@ function puzzle(){for(;;){const d=[...Array(52).keys()];for(let i=0;i<8;i++){con
 //UI
 const $=i=>document.getElementById(i);let g,S={net:0,n:0,good:0,lost:0},dealer=1,busy=false,msg='',log=[];
 try{S={...S,...JSON.parse(localStorage.getItem('poker-coach'))}}catch{}
-const card=c=>c===undefined?'<div class="card empty"></div>':c<0?'<div class="card back" aria-label="Hidden card"></div>':`<div class="card ${su(c)%3?'red':''}"><span>${RN[rk(c)]==='T'?10:RN[rk(c)]}</span><span>${SU[su(c)]}</span></div>`;
+const card=c=>c===undefined?'<div class="card empty"></div>':c<0?'<div class="card back" aria-label="Hidden card"></div>':`<div class="card ${su(c)%3?'red':''}"><span class="ix">${RN[rk(c)]==='T'?10:RN[rk(c)]}</span><span class="pip">${SU[su(c)]}\uFE0E</span></div>`;
+// only replace cards that changed, so just new cards animate
+function setCards(id,a){const e=$(id);a.forEach((c,i)=>{const h=card(c),o=e.children[i];if(!o)e.insertAdjacentHTML('beforeend',h);else if(o.dataset.k!==String(c))o.outerHTML=h;e.children[i].dataset.k=String(c)})}
+const chip=(n,t='')=>n?`<span class="chip"></span>${t}${n}`:'';
 const bar=a=>`<div class="bar"><i style="width:${pc(a.eq)}"></i>${a.toCall?`<u style="left:${pc(a.need)}"></u>`:''}</div><div class="dim">You win ${pc(a.eq)}${a.toCall?` · you need ${pc(a.need)} (yellow line)`:''}</div>`;
 const evs=(a,rs)=>`<table>${a.toCall?'<tr><td>Fold</td><td>0</td></tr>':''}<tr><td>${a.toCall?'Call '+a.toCall:'Check'}</td><td>${ch(a.call)}</td></tr>${rs.map(r=>`<tr><td>${a.toCall?'Raise':'Bet'} to ${r.to}</td><td>${ch(r.ev)}</td></tr>`).join('')}</table><div class="dim">Average chips won (EV)</div>`;
 const uniq=rs=>rs.filter((r,i)=>rs.findIndex(q=>q.to===r.to)===i).sort((x,y)=>x.to-y.to);
 function lbl(){const tc=g.bets[1]-g.bets[0],to=+$('amt').value;$('raise').textContent=(tc||g.bets[1]?'Raise to ':'Bet ')+to+(to===limits(g,0).max?' (all in)':'')}
 function draw(){const mine=!g.over&&!busy&&g.turn===0,tc=g.bets[1]-g.bets[0],L=limits(g,0);
- for(const p of[0,1])$('i'+p).textContent=`${g.stack[p]} chips${g.dealer===p?' · dealer':''}${g.bets[p]&&!g.over?' · bet '+g.bets[p]:''}`;
- $('c0').innerHTML=g.hole[0].map(card).join('');$('c1').innerHTML=g.hole[1].map(c=>card(g.over&&(!on()||g.show)?c:-1)).join('');
- $('board').innerHTML=[0,1,2,3,4].map(i=>card(g.board[i])).join('');$('pot').textContent='Pot '+g.pot;$('msg').textContent=msg;
+ for(const p of[0,1]){$('i'+p).textContent=g.stack[p]+' chips';$('d'+p).hidden=g.dealer!==p;$('b'+p).innerHTML=g.over?'':chip(g.bets[p]);
+  $('s'+p).className='seat'+(g.over?((p?-g.net:g.net)>0?' won':(p?-g.net:g.net)<0?' lost':''):g.turn===p?' on':'')}
+ setCards('c0',g.hole[0]);setCards('c1',g.hole[1].map(c=>g.over&&(!on()||g.show)?c:-1));
+ setCards('board',[0,1,2,3,4].map(i=>g.board[i]));$('pot').innerHTML=chip(g.pot,'Pot ');$('msg').textContent=msg;
+ const lv=log[log.length-1],tm=lv&&lv.match(/class="v (\w+)".*?<h3>(.*?)<\/h3>/);$('tip').hidden=!tm;if(tm){$('tip').className=tm[1];$('tip').textContent='Coach: '+tm[2]}
  $('made').textContent=g.board.length?CAT[cat(score([...g.hole[0],...g.board]))]:'';
  $('opp').textContent=on()?'Friend':'Bot';$('hint').hidden=on();$('play').hidden=g.over;$('next').hidden=!g.over;for(const b of $('play').querySelectorAll('button,input'))b.disabled=!mine;
  $('call').textContent=tc>0?'Call '+tc:'Check';$('fold').disabled=!mine||tc<=0;
  if(mine){$('raise').hidden=$('sizing').hidden=!L.can;$('amt').min=L.min;$('amt').max=L.max;$('amt').value=sizeTo(g,0,.65);lbl()}
- $('coach').innerHTML=log.slice().reverse().join('')||on()?'<span class="dim">The coach is off against friends, because it can only judge how the bot plays.</span>':'<span class="dim">Make your move. I will check it against the odds and explain any mistake.</span>';
+ $('coach').innerHTML=log.slice().reverse().join('')||(on()?'<span class="dim">The coach is off against friends, because it can only judge how the bot plays.</span>':'<span class="dim">Make your move. I will check it against the odds and explain any mistake.</span>');
  $('net').textContent=ch(on()?mnet:S.net);$('acc').textContent=S.n?`${pc(S.good/S.n)} of ${S.n}`:'none yet';$('lost').textContent=Math.round(S.lost)+' chips';
  try{localStorage.setItem('poker-coach',JSON.stringify(S))}catch{}}
 function end(){S.net+=g.net;msg+=endText()}
@@ -241,10 +270,9 @@ function newPuzzle(){Z=puzzle();Z.step=0;Z.ans=[];Z.o1=choices(Z.n,[Z.n-3,Z.n-2,
 function outs(){const by={};Z.win.forEach(x=>(by[x.k]=by[x.k]||[]).push(x.c));return Object.keys(by).sort((a,b)=>by[b].length-by[a].length).map(k=>`<div class="dim">${by[k].length} × ${CAT[k].toLowerCase()}</div><div class="outs">${by[k].sort((a,b)=>su(a)-su(b)||b-a).map(card).join('')}</div>`).join('')}
 function drawP(){const z=Z,B=(o,f)=>`<div class="row">${o.map(x=>`<button data-a="${x}">${f(x)}</button>`).join('')}</div>`,w=Math.round(z.w);
  const Q=(i,q,opts,f,right,expl)=>{if(z.step<i)return'';if(z.step===i)return`<div class="q"><b>${i+1}. ${q}</b>${B(opts,f)}</div>`;const ok=z.ans[i]===String(right);return`<div class="q ${ok?'good':'bad'}"><b>${i+1}. ${q}</b><p><b class="t">${ok?'Correct':'Not quite'}: ${f(right)}</b></p>${expl}</div>`};
- $('practice').innerHTML=`<div class="seat"><div><b>Bot</b><div class="dim">${CAT[z.now[1]]}, winning now</div></div><div class="cards">${z.bot.map(card).join('')}</div></div>
- <div class="mid"><div class="cards">${z.board.map(card).join('')}${card()}</div><div>One card is still to come.</div></div>
- <div class="seat"><div><b>You</b><div class="dim">${CAT[z.now[0]]}, losing now</div></div><div class="cards">${z.me.map(card).join('')}</div></div>
- <p>The pot was ${z.pot}. The bot bets ${z.bet}. You can call ${z.bet} or fold.</p>`
+ const P=(h,n,c,t,y)=>`<div class="seat">${`<div class="cards">${h.map(card).join('')}</div>`}<div class="plate"><span class="av ${c}">${y}\uFE0E</span><div><b>${n}</b><small>${t}</small></div></div></div>`,still=z.step?' still':'';
+ $('practice').innerHTML=`<div class="felt${still}">${P(z.bot,'Bot','',CAT[z.now[1]]+', winning now','♠')}<div class="cards" style="margin-top:18px">${z.board.map(card).join('')}${card()}</div><div style="margin:10px 0 16px">One card is still to come.</div>${P(z.me,'You','h',CAT[z.now[0]]+', losing now','♥')}</div>
+ <p class="ask">The pot was <b>${z.pot}</b>. The bot bets <b>${z.bet}</b>.<br>Call ${z.bet} or fold?</p>`
  +Q(0,'How many cards would make you win?',z.o1,x=>x+' cards',z.n,`${outs()}<p>These are your “outs”. There are 44 unseen cards, so you win ${z.n} out of 44 times. That is about <b>${w}%</b>.</p><p class="dim">Shortcut at the table: outs × 2 = ${z.n*2}%. Close enough.</p>`)
  +Q(1,'What share of the final pot do you pay?',z.o2,x=>x+'%',z.need,`<p>Final pot: ${z.pot} + ${z.bet} from the bot + ${z.bet} from you = 200. You pay ${z.bet} of 200, which is <b>${z.need}%</b>.</p><p class="dim">That is your price. You must win more often than this.</p>`)
  +Q(2,'So, call or fold?',['call','fold'],x=>x==='call'?'Call':'Fold',z.call?'call':'fold',`${bar({eq:z.w/100,need:z.need/100,toCall:z.bet})}<p>You win ${w}% and need ${z.need}%. ${z.call?'More than you need, so call.':'Less than you need, so fold.'}</p>
@@ -280,8 +308,10 @@ function chessStatus(){const c=C.game,w=x=>x===C.me?'You win':(C.friend?'Your fr
 function drawC(){if(!C)return;const c=C.game,h=c.history({verbose:true}),l=h[h.length-1],to=C.sel?c.moves({square:C.sel,verbose:true}).map(m=>m.to):[],F=[...'abcdefgh'],R=[8,7,6,5,4,3,2,1];
  if(C.me==='b'){F.reverse();R.reverse()}
  $('cb').innerHTML=R.map(r=>F.map(f=>{const s=f+r,q=c.get(s),dark=(f.charCodeAt(0)+r)%2===0;
-  return`<button data-s="${s}" aria-label="${s}${q?' '+(q.color==='w'?'white ':'black ')+{k:'king',q:'queen',r:'rook',b:'bishop',n:'knight',p:'pawn'}[q.type]:''}" class="${dark?'dk':'lt'}${l&&(l.from===s||l.to===s)?' last':''}${C.sel===s?' sel':''}${to.includes(s)?' to':''} ${q?q.color:''}">${q?GL[q.type]+'\uFE0E':''}</button>`}).join('')).join('');
+  return`<button data-s="${s}" data-c="${f===F[0]?r:''}${r===R[7]?f:''}" aria-label="${s}${q?' '+(q.color==='w'?'white ':'black ')+{k:'king',q:'queen',r:'rook',b:'bishop',n:'knight',p:'pawn'}[q.type]:''}" class="${dark?'dk':'lt'}${q&&q.type==='k'&&q.color===c.turn()&&c.in_check()?' chk':''}${l&&(l.from===s||l.to===s)?' last':''}${C.sel===s?' sel':''}${to.includes(s)?' to':''} ${q?q.color:''}">${q?GL[q.type]+'\uFE0E':''}</button>`}).join('')).join('');
  $('cb').querySelectorAll('button').forEach(b=>b.onclick=()=>tap(b.dataset.s));
+ for(const x of[0,1]){const col=x?(C.me==='w'?'b':'w'):C.me,o=h.filter(m=>m.captured&&m.color===col).map(m=>m.captured).sort((a,b)=>VAL[b]-VAL[a]);
+  $('p'+x).innerHTML=`<span class="av ${col==='b'?'k':''}">${GL.k}\uFE0E</span><div><b>${x?(C.friend?'Friend':'Bot'):'You'}</b> <span class="dim">${col==='w'?'White':'Black'}</span><div class="cap">${o.map(t=>GL[t]+'\uFE0E').join('')}</div></div>`}
  $('cs').textContent=chessStatus();$('cw').textContent=`You play ${C.me==='w'?'white':'black'} against ${C.friend?'your friend':'the bot'}.`;
  $('cm').textContent=h.map((m,i)=>(i%2?'':i/2+1+'. ')+m.san).join(' ')||'No moves yet.';
  $('cp').hidden=!C.promo;$('cn').textContent=C.friend&&on()?(chessOver()?'Rematch':'Resign'):'New game against the bot'}
